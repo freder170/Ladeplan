@@ -1,32 +1,42 @@
 {
-  "updated": "2026-12-07T13:54:16.630425+01:00",
-  "soc": 20.0,
-  "soc_updated": "2026-12-07T13:54:16.630425+01:00",
+  "updated": "2026-12-07T15:23:03.054046+01:00",
+  "soc": 5.0,
+  "soc_updated": "2026-12-07T15:23:03.054046+01:00",
   "soc_source": "zaptec",
   "soc_est": {
-    "base_soc": 20.0,
-    "base_at": 1795255814252,
+    "base_soc": 5.0,
+    "base_at": 1796653373738,
     "kwh": 0.0,
-    "last_session_kwh": 0.0
+    "last_session_kwh": 1.137
   },
-  "car_plugged": false,
+  "car_plugged": null,
   "car_charging": null,
   "charger": {
     "name": "Messi Zaptec",
     "id": "a0b3226b-9d90-4854-97f2-ae3394e51b83",
-    "mode": 1,
-    "plugged": false,
+    "mode": 5,
+    "plugged": true,
     "charging": false,
     "power_kw": 0.0,
-    "session_kwh": null,
+    "session_kwh": 1.137,
     "error": null
   },
-  "action": "bil ikke tilsluttet",
+  "action": "startet (genoptag)",
   "plan": {
-    "charge_now": false,
-    "reason": "ingen plan",
-    "blocks": [],
-    "deadline": null
+    "charge_now": true,
+    "reason": "engangs",
+    "need_kwh": 42.0,
+    "target": 50,
+    "deadline": "2026-12-07T16:30:00+01:00",
+    "short": true,
+    "cost": 51.99,
+    "blocks": [
+      {
+        "start": "2026-12-07T15:23:03.054046+01:00",
+        "end": "2026-12-07T16:30:00+01:00"
+      }
+    ],
+    "manual_cleared": false
   },
   "tariff_source": "skøn",
   "hours": [
