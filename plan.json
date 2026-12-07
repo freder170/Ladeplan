@@ -39,8 +39,8 @@
   "override": null,
   "manual": null,
   "soc_manual": {
-    "soc": 20,
-    "at": 1795255814252
+    "soc": 5,
+    "at": 1796653356418
   },
   "settings": {
     "battery": 84,
@@ -50,5 +50,5 @@
     "transport": 0.25,
     "tax": 0.008
   },
-  "updated": "2026-11-21T10:10:14.252Z"
+  "updated": "2026-12-07T14:22:36.418Z"
 }
