@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "updated": "2026-12-24T00:13:54.552415+01:00",
   "soc": 30.0,
   "soc_updated": "2026-12-24T00:13:54.552415+01:00",
@@ -6,6 +7,15 @@
   "soc_est": {
     "base_soc": 30.0,
     "base_at": 1798067616902,
+=======
+  "updated": "2026-12-24T00:14:09.326682+01:00",
+  "soc": 30.0,
+  "soc_updated": "2026-12-24T00:14:09.326682+01:00",
+  "soc_source": "zaptec",
+  "soc_est": {
+    "base_soc": 30.0,
+    "base_at": 1798067629867,
+>>>>>>> Stashed changes
     "kwh": 0.0,
     "last_session_kwh": 0.0
   },
@@ -19,14 +29,24 @@
     "charging": false,
     "power_kw": 0.0,
     "session_kwh": 0.0,
-    "error": null
+    "error": "genoptag: HTTPSConnectionPool(host='api.zaptec.com', port=443): Read t | godkend: 500 Server Error: Internal Server Erro"
   },
-  "action": "uændret",
+  "action": null,
   "plan": {
-    "charge_now": false,
-    "reason": "ingen plan",
-    "blocks": [],
-    "deadline": null
+    "charge_now": true,
+    "reason": "manuel",
+    "need_kwh": 65.3,
+    "target": 100,
+    "deadline": "2026-12-26T00:14:09.326682+01:00",
+    "short": false,
+    "cost": 47.88,
+    "blocks": [
+      {
+        "start": "2026-12-24T00:14:09.326682+01:00",
+        "end": "2026-12-24T06:10:31.144864+01:00"
+      }
+    ],
+    "manual_cleared": false
   },
   "tariff_source": "skøn",
   "hours": [
