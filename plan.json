@@ -36,14 +36,11 @@
       "on": false
     }
   ],
-  "override": {
-    "at": 1796657400000,
-    "pct": 50
-  },
+  "override": null,
   "manual": null,
   "soc_manual": {
-    "soc": 5,
-    "at": 1796653373738
+    "soc": 30,
+    "at": 1798067616902
   },
   "settings": {
     "battery": 84,
@@ -53,5 +50,5 @@
     "transport": 0.25,
     "tax": 0.008
   },
-  "updated": "2026-12-07T14:22:53.738Z"
+  "updated": "2026-12-23T23:13:36.902Z"
 }
