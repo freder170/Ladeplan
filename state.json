@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T11:10:27.392607+01:00",
+  "updated": "2026-12-23T18:21:47.100346+01:00",
   "soc": 76.9,
-  "soc_updated": "2026-12-23T11:10:27.392607+01:00",
+  "soc_updated": "2026-12-23T18:21:47.100346+01:00",
   "soc_source": "zaptec",
   "soc_est": {
     "base_soc": 5.0,
@@ -9,19 +9,19 @@
     "kwh": 67.128,
     "last_session_kwh": 0.0
   },
-  "car_plugged": false,
+  "car_plugged": null,
   "car_charging": null,
   "charger": {
     "name": "Messi Zaptec",
     "id": "a0b3226b-9d90-4854-97f2-ae3394e51b83",
-    "mode": 1,
-    "plugged": false,
-    "charging": false,
+    "mode": 3,
+    "plugged": true,
+    "charging": true,
     "power_kw": 0.0,
     "session_kwh": 0.0,
     "error": null
   },
-  "action": "bil ikke tilsluttet",
+  "action": "stoppet",
   "plan": {
     "charge_now": false,
     "reason": "ingen plan",
@@ -992,123 +992,123 @@
     },
     {
       "t": "2026-12-24T00:00:00+01:00",
-      "spot": 1.01332,
-      "est": true
+      "spot": 0.14839,
+      "est": false
     },
     {
       "t": "2026-12-24T01:00:00+01:00",
-      "spot": 0.98865,
-      "est": true
+      "spot": 0.13606,
+      "est": false
     },
     {
       "t": "2026-12-24T02:00:00+01:00",
-      "spot": 0.97113,
-      "est": true
+      "spot": 0.12051,
+      "est": false
     },
     {
       "t": "2026-12-24T03:00:00+01:00",
-      "spot": 0.93818,
-      "est": true
+      "spot": 0.13288,
+      "est": false
     },
     {
       "t": "2026-12-24T04:00:00+01:00",
-      "spot": 0.92715,
-      "est": true
+      "spot": 0.12935,
+      "est": false
     },
     {
       "t": "2026-12-24T05:00:00+01:00",
-      "spot": 0.9557,
-      "est": true
+      "spot": 0.12479,
+      "est": false
     },
     {
       "t": "2026-12-24T06:00:00+01:00",
-      "spot": 1.05555,
-      "est": true
+      "spot": 0.10569,
+      "est": false
     },
     {
       "t": "2026-12-24T07:00:00+01:00",
-      "spot": 1.16976,
-      "est": true
+      "spot": 0.26243,
+      "est": false
     },
     {
       "t": "2026-12-24T08:00:00+01:00",
-      "spot": 1.24663,
-      "est": true
+      "spot": 0.49687,
+      "est": false
     },
     {
       "t": "2026-12-24T09:00:00+01:00",
-      "spot": 1.25215,
-      "est": true
+      "spot": 0.67747,
+      "est": false
     },
     {
       "t": "2026-12-24T10:00:00+01:00",
-      "spot": 1.22007,
-      "est": true
+      "spot": 0.66865,
+      "est": false
     },
     {
       "t": "2026-12-24T11:00:00+01:00",
-      "spot": 1.17679,
-      "est": true
+      "spot": 0.65005,
+      "est": false
     },
     {
       "t": "2026-12-24T12:00:00+01:00",
-      "spot": 1.18915,
-      "est": true
+      "spot": 0.69182,
+      "est": false
     },
     {
       "t": "2026-12-24T13:00:00+01:00",
-      "spot": 1.22705,
-      "est": true
+      "spot": 0.75953,
+      "est": false
     },
     {
       "t": "2026-12-24T14:00:00+01:00",
-      "spot": 1.29025,
-      "est": true
+      "spot": 0.83354,
+      "est": false
     },
     {
       "t": "2026-12-24T15:00:00+01:00",
-      "spot": 1.35968,
-      "est": true
+      "spot": 0.97121,
+      "est": false
     },
     {
       "t": "2026-12-24T16:00:00+01:00",
-      "spot": 1.40606,
-      "est": true
+      "spot": 1.04822,
+      "est": false
     },
     {
       "t": "2026-12-24T17:00:00+01:00",
-      "spot": 1.42676,
-      "est": true
+      "spot": 1.07828,
+      "est": false
     },
     {
       "t": "2026-12-24T18:00:00+01:00",
-      "spot": 1.41198,
-      "est": true
+      "spot": 1.04856,
+      "est": false
     },
     {
       "t": "2026-12-24T19:00:00+01:00",
-      "spot": 1.35566,
-      "est": true
+      "spot": 1.03013,
+      "est": false
     },
     {
       "t": "2026-12-24T20:00:00+01:00",
-      "spot": 1.2719,
-      "est": true
+      "spot": 1.03933,
+      "est": false
     },
     {
       "t": "2026-12-24T21:00:00+01:00",
-      "spot": 1.18582,
-      "est": true
+      "spot": 1.02269,
+      "est": false
     },
     {
       "t": "2026-12-24T22:00:00+01:00",
-      "spot": 1.12904,
-      "est": true
+      "spot": 1.03701,
+      "est": false
     },
     {
       "t": "2026-12-24T23:00:00+01:00",
-      "spot": 1.04404,
-      "est": true
+      "spot": 0.99367,
+      "est": false
     }
   ],
   "tariffs": null
