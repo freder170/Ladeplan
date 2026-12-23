@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T18:21:47.100346+01:00",
+  "updated": "2026-12-23T23:04:38.374410+01:00",
   "soc": 76.9,
-  "soc_updated": "2026-12-23T18:21:47.100346+01:00",
+  "soc_updated": "2026-12-23T23:04:38.374410+01:00",
   "soc_source": "zaptec",
   "soc_est": {
     "base_soc": 5.0,
@@ -14,14 +14,14 @@
   "charger": {
     "name": "Messi Zaptec",
     "id": "a0b3226b-9d90-4854-97f2-ae3394e51b83",
-    "mode": 3,
+    "mode": 5,
     "plugged": true,
-    "charging": true,
+    "charging": false,
     "power_kw": 0.0,
     "session_kwh": 0.0,
     "error": null
   },
-  "action": "stoppet",
+  "action": "uændret",
   "plan": {
     "charge_now": false,
     "reason": "ingen plan",
