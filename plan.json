@@ -40,7 +40,7 @@
   "manual": null,
   "soc_manual": {
     "soc": 80,
-    "at": 1798431565375
+    "at": 1798431570777
   },
   "settings": {
     "battery": 84,
@@ -50,5 +50,5 @@
     "transport": 0.25,
     "tax": 0.008
   },
-  "updated": "2026-12-28T04:19:25.375Z"
+  "updated": "2026-12-28T04:19:30.777Z"
 }
