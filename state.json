@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "updated": "2026-12-28T05:19:34.855223+01:00",
   "soc": 100.0,
   "soc_updated": "2026-12-28T05:19:34.855223+01:00",
@@ -6,6 +7,15 @@
   "soc_est": {
     "base_soc": 100.0,
     "base_at": 1798431556991,
+=======
+  "updated": "2026-12-28T05:19:53.125214+01:00",
+  "soc": 80.0,
+  "soc_updated": "2026-12-28T05:19:53.125214+01:00",
+  "soc_source": "zaptec",
+  "soc_est": {
+    "base_soc": 80.0,
+    "base_at": 1798431570777,
+>>>>>>> Stashed changes
     "kwh": 0.0,
     "last_session_kwh": 31.508
   },
