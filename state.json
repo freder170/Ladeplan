@@ -1,5 +1,6 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "updated": "2026-12-28T05:19:34.855223+01:00",
   "soc": 100.0,
   "soc_updated": "2026-12-28T05:19:34.855223+01:00",
@@ -16,6 +17,15 @@
     "base_soc": 80.0,
     "base_at": 1798431570777,
 >>>>>>> Stashed changes
+=======
+  "updated": "2026-12-28T05:20:13.632119+01:00",
+  "soc": 80.0,
+  "soc_updated": "2026-12-28T05:20:13.632119+01:00",
+  "soc_source": "zaptec",
+  "soc_est": {
+    "base_soc": 80.0,
+    "base_at": 1798431585415,
+>>>>>>> Stashed changes
     "kwh": 0.0,
     "last_session_kwh": 31.508
   },
@@ -31,12 +41,22 @@
     "session_kwh": 31.508,
     "error": null
   },
-  "action": "uændret",
+  "action": "startet (genoptag)",
   "plan": {
-    "charge_now": false,
-    "reason": "ingen plan",
-    "blocks": [],
-    "deadline": null
+    "charge_now": true,
+    "reason": "manuel",
+    "need_kwh": 18.7,
+    "target": 100,
+    "deadline": "2026-12-30T05:20:13.632119+01:00",
+    "short": false,
+    "cost": 14.19,
+    "blocks": [
+      {
+        "start": "2026-12-28T05:20:13.632119+01:00",
+        "end": "2026-12-28T07:02:02.723028+01:00"
+      }
+    ],
+    "manual_cleared": false
   },
   "tariff_source": "skøn",
   "hours": [
